@@ -1,0 +1,31 @@
+.group-filter {
+    box-sizing: border-box;
+    width: 100%;
+    height: 100%;
+    min-width: 120px;
+    display: flex;
+    align-items: center;
+    padding: 2px;
+    font-family: var(--group-font, "Segoe UI", sans-serif);
+}
+
+.group-filter__select {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    height: var(--group-height, 40px);
+    padding: 0 36px 0 12px;
+    border: var(--group-border-width, 1px) solid var(--group-border, #D1D5DB);
+    border-radius: var(--group-radius, 8px);
+    background-color: var(--group-background, #FFFFFF);
+    color: var(--group-text, #202124);
+    font: inherit;
+    font-size: var(--group-font-size, 14px);
+    outline-offset: 2px;
+    text-overflow: ellipsis;
+}
+
+.group-filter__select:disabled {
+    cursor: not-allowed;
+    opacity: 0.65;
+}

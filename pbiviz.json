@@ -1,0 +1,20 @@
+{
+  "visual": {
+    "name": "GroupFilter",
+    "displayName": "Seletor de Grupo",
+    "guid": "PBI_CV_3C8E7B5A_0FC1_4C9D_9AE3_2C39A56A81F4",
+    "visualClassName": "Visual",
+    "version": "1.0.0.0",
+    "description": "Seleciona um grupo através de um filtro de relatório.",
+    "supportUrl": "https://github.com/rehnatokkj/powerbivisual",
+    "gitHubUrl": "https://github.com/rehnatokkj/powerbivisual"
+  },
+  "apiVersion": "5.8.0",
+  "author": {
+    "name": "rehnatokkj",
+    "email": "370430992+rehnatokkj@users.noreply.github.com"
+  },
+  "externalJS": [],
+  "style": "style/visual.less",
+  "capabilities": "capabilities.json"
+}

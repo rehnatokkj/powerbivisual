@@ -1,0 +1,4 @@
+node_modules/
+dist/
+.tmp/
+.powerbi-visuals-tools/
