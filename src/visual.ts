@@ -30,7 +30,11 @@ export class Visual implements IVisual {
     private target?: IFilterColumnTarget;
     private selectedGroup = "";
 
-    constructor(options: VisualConstructorOptions) {
+    constructor(options?: VisualConstructorOptions) {
+        if (!options) {
+            throw new Error("Power BI did not provide visual constructor options.");
+        }
+
         this.host = options.host;
         this.formattingSettingsService = new FormattingSettingsService();
         this.settings = new VisualSettings();
